@@ -30,6 +30,14 @@ a:hover		{color:#FF0000;}
   align-items: center;
   flex-wrap: wrap;
 }
+  #logo{
+    margin:10px 10px;
+  }
+  #logo img{
+    width:60px;
+    height:60px;
+    display:block;
+  }
   #sitename{
     margin:0px 10px;
   }
